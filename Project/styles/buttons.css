@@ -1,0 +1,48 @@
+
+     .subscribe-button{
+        background-color: red;
+        color: white;
+        border-radius: 5px;
+        border: none;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .subscribe-button :hover {
+        background-color: green;
+    }
+
+    .subscribe-button :active{
+        background-color: blue;
+    }
+    .join-button{
+      font-size: medium;
+      font-weight: lighter;
+      background-color: white;
+      color: blue;
+      cursor: pointer;
+      padding-left: 30px;
+      padding-right: 30px;
+      padding-top: 10px;
+      padding-bottom: 10px;
+    }
+    .join-button :hover {
+        background-color: blue;
+    }
+
+    .tweet-button{
+        font-size: medium;
+        background-color: blue;
+        color: white;
+        border-radius: 18px;
+        border: none;
+        margin-left: 10px;
+        cursor: pointer;
+        box-shadow: 10px 10px 10px black;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
